@@ -24,6 +24,7 @@ public class MainActivity extends Activity {
         Button overlayBtn = findViewById(R.id.overlay_perm);
         Button accessBtn = findViewById(R.id.accessibility);
         Button adminBtn = findViewById(R.id.admin);
+        Button testBtn = findViewById(R.id.test_mode);
         
         save.setOnClickListener(v -> {
             String p = password.getText().toString();
@@ -43,6 +44,11 @@ public class MainActivity extends Activity {
             intent.putExtra(DevicePolicyManager.EXTRA_DEVICE_ADMIN, adminComponent);
             intent.putExtra(DevicePolicyManager.EXTRA_ADD_EXPLANATION, "Aktifkan untuk mengamankan sistem.");
             startActivity(intent);
+        });
+        testBtn.setOnClickListener(v -> {
+            boolean current = prefs.getBoolean("test_mode", false);
+            prefs.edit().putBoolean("test_mode", !current).apply();
+            Toast.makeText(this, "Mode Uji: " + (!current ? "AKTIF (Kick Mati)" : "MATI (Kick Nyala)"), Toast.LENGTH_LONG).show();
         });
     }
 }

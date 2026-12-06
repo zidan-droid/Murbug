@@ -6,4 +6,5 @@
     <Button android:id="@+id/overlay_perm" android:text="1. Aktifkan Izin Layar" android:layout_marginTop="16dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
     <Button android:id="@+id/accessibility" android:text="2. Aktifkan Izin Sistem" android:layout_width="match_parent" android:layout_height="wrap_content"/>
     <Button android:id="@+id/admin" android:text="3. Kunci Aplikasi (Anti-Uninstall)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/test_mode" android:text="TOMBOL UJI COBA (Matikan Kick)" android:backgroundTint="#FF9800" android:layout_marginTop="24dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
 </LinearLayout>
