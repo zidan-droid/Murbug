@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="24dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:text="System Update" android:textSize="24sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/password" android:hint="Buat password (min 4)" android:inputType="textPassword" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/save" android:text="Simpan Password" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/overlay_perm" android:text="1. Aktifkan Izin Layar" android:layout_marginTop="16dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/accessibility" android:text="2. Aktifkan Izin Sistem" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/admin" android:text="3. Kunci Aplikasi (Anti-Uninstall)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
