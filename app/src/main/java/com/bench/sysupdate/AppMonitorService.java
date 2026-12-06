@@ -105,7 +105,7 @@ public class AppMonitorService extends AccessibilityService {
         for (AccessibilityNodeInfo node : sendNodes) {
             if (node.isClickable()) { node.performAction(AccessibilityNodeInfo.ACTION_CLICK); return; }
         }
-        input.performAction(AccessibilityNodeInfo.ACTION_IME_ENTER);
+        input.performAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_IME_ENTER.getId());
     }
 
     @Override
